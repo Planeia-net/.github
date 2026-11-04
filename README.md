@@ -21,20 +21,20 @@ GitHub organization-level Copilot custom instructions are configured in the orga
 
 ## Shared Google Ads image skill
 
-[Google Ads images](./.agents/skills/google-ads-images/SKILL.md) activates for requests such as "create google ads images" and reads [google-ads-images](./google-ads-images) for current sizes. Edit that reference file to change dimensions; the skill does not duplicate them.
+[Google Ads images](./.agents/skills/planeia-ad-images/SKILL.md) activates for requests such as "create google ads images" and reads [google-ads-images](./google-ads-images) for current sizes. Edit that reference file to change dimensions; the skill does not duplicate them.
 
 ## Shared image and video generation skill
 
-[Image and video generation](./.agents/skills/image-video-generation/SKILL.md) covers realistic avatars, reference-derived angles, relighting, and continuity-aware motion. The root agent router and bootstrap templates link to this skill; they load it only for relevant requests, and it does not force photorealism.
+[Image and video generation](./.agents/skills/planeia-image-video/SKILL.md) covers realistic avatars, reference-derived angles, relighting, and continuity-aware motion. The root agent router and bootstrap templates link to this skill; they load it only for relevant requests, and it does not force photorealism.
 
 The root agent router and bootstrap templates link to the Google Ads image skill. Existing repositories must load this router or add the same task-specific link to their instructions; updating templates does not update existing copies.
 
 For a shared ChatGPT project, also add this rule when the project handles visual-generation requests, and ensure team members have connected GitHub access to this private repository:
 
-> When someone asks to generate or edit images or videos involving realistic people or avatars, reference-derived camera angles, relighting, or continuity-aware motion, read and follow https://github.com/Planeia-net/.github/blob/main/.agents/skills/image-video-generation/SKILL.md. Load it only when relevant and preserve the requested visual medium and style.
+> When someone asks to generate or edit images or videos involving realistic people or avatars, reference-derived camera angles, relighting, or continuity-aware motion, read and follow https://github.com/Planeia-net/.github/blob/main/.agents/skills/planeia-image-video/SKILL.md. Load it only when relevant and preserve the requested visual medium and style.
 
 For a shared ChatGPT project, add this rule to the project's instructions and ensure team members have connected GitHub access to this private repository:
 
-> When someone asks to create Google Ads images, read and follow https://github.com/Planeia-net/.github/blob/main/.agents/skills/google-ads-images/SKILL.md and fetch https://github.com/Planeia-net/.github/blob/main/google-ads-images for the current size instructions before generating.
+> When someone asks to create Google Ads images, read and follow https://github.com/Planeia-net/.github/blob/main/.agents/skills/planeia-ad-images/SKILL.md and fetch https://github.com/Planeia-net/.github/blob/main/google-ads-images for the current size instructions before generating.
 
 Saving a skill in GitHub does not install it in every ChatGPT conversation. Automatic use requires the host to load the skill or the project instructions above. No workspace-wide installation is implied by this repository change.

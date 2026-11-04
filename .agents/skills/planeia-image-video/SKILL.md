@@ -1,5 +1,5 @@
 ---
-name: image-video-generation
+name: planeia-image-video
 description: Create or direct images and videos involving realistic people or avatars, reference-derived camera angles, relighting, or continuity-aware motion. Trigger on image/video generation or editing requests when these techniques are relevant; do not impose photorealism when the brief calls for another style.
 ---
 
