@@ -10,6 +10,7 @@ Use [writing/index.md](./writing/index.md) as the router. Load only the files tr
 - Insurance content -> [writing/insurance-boundaries.md](./writing/insurance-boundaries.md)
 - SEO / organic search -> [writing/seo-writing.md](./writing/seo-writing.md)
 - Research, factual claims, statistics, legal/regulatory or current information -> [writing/source-policy.md](./writing/source-policy.md)
+- Outbound and cold email -> [writing/outbound-email.md](./writing/outbound-email.md)
 
 Project repositories should keep only brand-, product-, channel-, design-, and workflow-specific instructions locally. Shared standards should be linked here rather than duplicated.
 

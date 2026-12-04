@@ -29,7 +29,7 @@ This skill contains shared workflow rules, not a universal brand preset. Follow 
 
 ## Evidence and insurance
 
-Load the applicable shared standards through the organization router: human writing for publishable prose, source policy for research and factual/current claims, insurance boundaries for insurance content, and SEO guidance for organic-search work.
+Load the applicable shared standards through the organization router: human writing for publishable prose, source policy for research and factual/current claims, insurance boundaries for insurance content, SEO guidance for organic-search work, and outbound email rules for cold and outbound emails.
 
 - Never invent product capabilities, integrations, prices, savings, customer results, testimonials, partnerships, registration, regulatory status or citations.
 - Distinguish verified fact, observation, interpretation, recommendation, illustrative example and unresolved claim. Keep material unresolved claims out of publishable content.

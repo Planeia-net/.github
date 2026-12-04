@@ -6,6 +6,7 @@ For writing tasks, load only the canonical standards that apply:
 - Insurance content -> `writing/insurance-boundaries.md`
 - SEO / organic search -> `writing/seo-writing.md`
 - Research, factual claims, statistics, legal/regulatory or current information -> `writing/source-policy.md`
+- Outbound and cold email (lemlist sequences, follow-ups, prospecting) -> `writing/outbound-email.md`
 
 Repository-specific instructions may add stricter brand, channel, product, or workflow rules. They must not weaken factual accuracy, compliance, or source discipline.
 
