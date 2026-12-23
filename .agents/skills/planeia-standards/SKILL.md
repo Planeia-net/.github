@@ -40,10 +40,10 @@ Load the applicable shared standards through the organization router: human writ
 
 ## Media and brand truth
 
-For synthetic media, read the approved decision rule:
-https://github.com/Planeia-net/Planeia-Repository/blob/main/prompts/social-content/shared/synthetic-media-disclosure.md
+For AI chatbots, voice agents and synthetic media, follow the "AI disclosure" section of the shared insurance boundaries:
+https://github.com/Planeia-net/.github/blob/main/writing/insurance-boundaries.md
 
-Apply its evidence, consent, media-category and disclosure-placement decisions to company assets; this does not import Planeia's visual identity into another brand. The rule is an internal transparency standard, not a claim of legal or platform compliance. Verify applicable platform requirements when needed.
+Verify applicable platform requirements when needed. For ads and comparison claims, follow the "Comparison claims" and "Advertising in Portugal" sections of the same file, and check which brand is the registered mediator in the brand repository.
 
 - Real testimonials and case studies require genuine evidence. Generated characters and sample dashboards are not customer proof.
 - Use approved likeness/voice permissions for recreations. Disclosure does not cure a fabricated endorsement or unauthorized identity.

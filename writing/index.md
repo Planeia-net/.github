@@ -5,7 +5,7 @@ Canonical writing standards for repositories in the Planeia-net organization.
 Load only what the task needs:
 
 - Publishable prose -> [human-writing.md](./human-writing.md)
-- Insurance content -> [insurance-boundaries.md](./insurance-boundaries.md)
+- Insurance content, including comparison claims, AI disclosure and insurance advertising in Portugal -> [insurance-boundaries.md](./insurance-boundaries.md)
 - SEO / organic-search work -> [seo-writing.md](./seo-writing.md)
 - Research, factual claims, statistics, legal/regulatory or current information -> [source-policy.md](./source-policy.md)
 - Outbound and cold email (lemlist sequences, follow-ups, prospecting) -> [outbound-email.md](./outbound-email.md)
