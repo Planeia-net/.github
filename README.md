@@ -8,6 +8,7 @@ Use [writing/index.md](./writing/index.md) as the router. Load only the files tr
 
 - Publishable prose -> [writing/human-writing.md](./writing/human-writing.md)
 - Insurance content -> [writing/insurance-boundaries.md](./writing/insurance-boundaries.md)
+- Financial content -> [writing/financial-boundaries.md](./writing/financial-boundaries.md)
 - SEO / organic search -> [writing/seo-writing.md](./writing/seo-writing.md)
 - Research, factual claims, statistics, legal/regulatory or current information -> [writing/source-policy.md](./writing/source-policy.md)
 - Outbound and cold email -> [writing/outbound-email.md](./writing/outbound-email.md)
