@@ -1,0 +1,1 @@
+Before any task, open and follow [AGENTS.md](../AGENTS.md) (https://github.com/Planeia-net/.github/blob/main/AGENTS.md). It holds the rules for every AI tool and links the writing, insurance and financial standards and the skills to use. If you cannot open it or a standard it links, say so and do not write the content it covers. Keep rules there, not here.

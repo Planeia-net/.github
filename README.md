@@ -17,7 +17,12 @@ Project repositories should keep only brand-, product-, channel-, design-, and w
 
 ## Repository bootstrap
 
-For a new repository, copy the lightweight router from [templates/AGENTS.md](./templates/AGENTS.md). If GitHub Copilot repository instructions are used, also copy [templates/copilot-instructions.md](./templates/copilot-instructions.md) to `.github/copilot-instructions.md` in that repository.
+`AGENTS.md` is the single rule file for every AI tool in every repository. For a new repository:
+
+1. Create `AGENTS.md`. Link the shared standards it needs and copy the "Same rules for every AI tool" section from [AGENTS.md](./AGENTS.md).
+2. Copy [CLAUDE.md](./CLAUDE.md), [GEMINI.md](./GEMINI.md) and [.github/copilot-instructions.md](./.github/copilot-instructions.md). They only point to `AGENTS.md`; change the repository name in the Copilot file.
+
+To connect another AI tool, including the company's own LLM: if it reads `AGENTS.md` by itself, nothing is needed. Otherwise, add a file in the tool's own format that only points to `AGENTS.md`, or load `AGENTS.md` and the standards it links as the tool's system instructions.
 
 GitHub organization-level Copilot custom instructions are configured in the organization settings, not inherited automatically from this repository.
 
