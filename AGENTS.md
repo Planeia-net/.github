@@ -1,5 +1,15 @@
 # Planeia-net organization agent router
 
+## Same rules for every AI tool (permanent rule)
+
+This file holds the repository-wide rules for every AI tool: Claude, Codex, ChatGPT, Copilot, Cursor, Grok, Gemini, the company's own LLM and any other tool connected to GitHub.
+
+- Change rules here, or in the shared standards this file links to, never in a tool's own file. `CLAUDE.md`, `GEMINI.md` and `.github/copilot-instructions.md` only point here.
+- Before a task, open and read each linked standard that applies to it. If one cannot be opened, say so and do not write the content it covers.
+- A tool that does not read `AGENTS.md` by itself gets a small file that points here, or has this file loaded as its system instructions. Check that it follows the rules before using it for real work.
+
+## Writing tasks
+
 For writing tasks, load only the canonical standards that apply:
 
 - Publishable prose -> `writing/human-writing.md`
